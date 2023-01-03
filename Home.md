@@ -80,7 +80,7 @@ Teams Toolkit can integrate with your Teams app project. As long as your project
 
 Here are the prerequisites for integrating Teams Toolkit with your project:
 * Install Teams Toolkit VSCode extension pre-release version
-* Install Teams Toolkit CLI version alpha- (#TODO: set the version here)
+* Install Teams Toolkit CLI alpha version
 
 ## Teams Toolkit Integration
 
