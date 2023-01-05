@@ -58,6 +58,7 @@ Following shows the step-by-step flow after clicking F5, and the place where eac
 
 5. Task `Install tools and Build project` is to execute lifecycle `deploy` to ensure local project is runnable. It's referencing `teamsapp.local.yml` so the steps and actions can be customized in `teamsapp.local.yml`.
     ``` json
+    // tasks.json
     {
         "label": "Install tools and Build project",
         "type": "teamsfx",
